@@ -45,5 +45,10 @@ Sales increased consecutively in April and May and later dropped in June by 52% 
 July 2026 recorded an increase in sales, generating revenue of $44,633.84, which is a 49% increase from the previous year. Sales then dropped by 51% in August 2026 to $21,200.92 and continued to increase in the following months.
 ![Revenue YoY](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Revenue%20YoY.png)
 
+### Product-Level Performance
+Electronics accounted for the majority share of sales at 24.89%, with revenue of $130,897.58. Order volume was also highest in both years, at 18 and 19, respectively.  In terms of average order value (AOV), electronics came second to apparel with an AOV of $3,537.77.
+Beauty products were high in demand, with an order volume of 28. They contributed a low share of revenue (14.22%) and an AOV of $2,670.28, the lowest among product categories.
+Sports products have the least number of orders at 22, producing a percentage share of revenue of 14.67%. The average order value (AOV) is decent at $3,507.70, making it the third-highest.
+
 
 
