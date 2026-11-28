@@ -10,4 +10,5 @@ Insights and recommendations are provided in the following key areas:
 -	**Regional Comparisons:** An evaluation of share of revenue by region.
 
 You can download an interactive Power BI dashboard here.
+
 The documentation for fine-tuning the data model is available here.
