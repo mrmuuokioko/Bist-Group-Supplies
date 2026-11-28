@@ -25,7 +25,6 @@ Below is an entity relationship diagram.
 After peaking in April 2025, there has been a rollercoaster in sales performance with significant peaks in December 2025 and July 2026. Significant declines were recorded in September 2025, March 2026, and June 2026. June 2026 is the only month that managed to beat its target, with revenue of $6,132.94 and a target revenue of $6,000.  No sales were made in August 2025. Key performance indicators have shown a year-on-year decline in revenue and average order value (AOV) of -2.47%, while order volume remained at a constant rate of 0.00%. While the revenue generated never fell far from its targets, the following sections will explore additional contributing factors and highlight key areas for improvement.
 
 Below is the overview page from the Power BI dashboard, and more examples are included throughout the report. 
-
 The entire interactive dashboard can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
 
-![Dashboard Overview](https://github.com/mrmuuokioko/Bist-Group-Supplies/assets/)
+![Dashboard Overview](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Overview_Bist%20Group%20Supplies.png)
