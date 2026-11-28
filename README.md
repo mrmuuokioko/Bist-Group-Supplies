@@ -93,7 +93,7 @@ The campaigns that generated more Earnings Per Click (EPC) than Cost Per Click (
 
 Below is the marketing insights page from the Power BI dashboard.
 
-![Campaigns]()
+![Campaigns](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Marketing_Bist%20Group%20Supplies.png)
 
 
 
