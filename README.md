@@ -12,3 +12,10 @@ Insights and recommendations are provided in the following key areas:
 You can download an interactive Power BI dashboard here.
 
 The documentation for fine-tuning the data model is available here.
+
+# Data Structure and Initial Checks
+Bist Group’s data model consists of 12 tables: fact_sales, fact_sales_targets, fact_campaign_spend, fact_promoted_campaign, fact_inventory, fact_order_process, dim_campaign, dim_customer, dim_date, dim_geo, dim_order_flags, dim_product, and security_rls. fact_sales is the main fact table with 200 records.
+
+Below is an entity relationship diagram.
+
+
