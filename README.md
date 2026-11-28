@@ -63,9 +63,11 @@ November 2025 recorded a loss of -$2,252.86, attributed to the Black Friday camp
 March 2026 recorded a loss of -$6,157.24 due to the company making less sales than the amount spent to run the Spring Launch 2026 campaign.
 The highest profit was recorded in April 2025, amounting to $41,597.16, followed by July 2026 and December 2025 at $39,650.83 and $38,261.18, respectively. None of these can be directly attributed to marketing campaigns since none were running during these periods. 
 
-![Operating Profit]()
+![Operating Profit](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Operating%20Profit%20YoY.png)
 
 Electronics are the overall greatest contributors of profit at $114,469.98 followed by apparel and home products both at $89,661.12 and $69,571.71 respectively.
+
+![Profits]()
 
 
 
