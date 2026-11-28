@@ -28,3 +28,16 @@ Below is the overview page from the Power BI dashboard, and more examples are in
 The entire interactive dashboard can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
 
 ![Dashboard Overview](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Overview_Bist%20Group%20Supplies.png)
+
+### Sales Trends
+The company started with a gradual increase in sales from the initial month of February 2025 to its highest peak of $47,073.49 in revenue in April 2025. The growth is attributed to the Spring Launch marketing campaign that ran through March 2025. The peak in April is due to the holiday sales.
+At the beginning of May 2025, revenue dropped drastically for two consecutive months, and it slightly recovered in July 2025 with revenue of $22,915.12. This slight recovery is due to the Summer Sale campaign that ran from 15th June to 15th July. 
+No sales were made in August 2025 since the company’s website had gone down. Restructuring of the website and mobile app was ongoing during this period.
+With the website and mobile app running, September 2025 started on a low note, generating the least amount of revenue among the active months of 2025. The revenue generated was $7,556.28. Sales increased gradually year-on-year till the end of the year, with December 2025 generating revenue of $43,332.68. Two marketing campaigns ran through this period in 2025, i.e., Back to School (from 20th August to 10th September) and Black Friday (from 25th to 30th November). No campaign ran during this period in 2026. Therefore, the surge in sales during this period can be attributed to seasonal impact rather than effective marketing.
+January 2026 marked a slow start with a revenue of $17,664.33. The New Year Clearance campaign was running during this period.
+The month of February peaked on a year-on-year basis. 2026 generated a revenue of $36,068.44 which is an increase from $30,035.25 in 2025. No marketing campaign ran in either year during this period, making it a good month for the business.
+Sales dropped drastically in March 2026 to a low of $6,742.06. The Spring Launch 2026 campaign ran from the first day of the month to the last, making it a poor-performing marketing campaign. This is the last campaign in the data model. The subsequent sales were generated organically.
+Sales increased consecutively in April and May and later dropped in June by 52% to $6,132.94. June performed poorly on a year-on-year basis. No marketing campaigns ran during this month in both years. This is a poor-performing month for the business.
+July 2026 recorded an increase in sales, generating revenue of $44,633.84, which is a 49% increase from the previous year. Sales then dropped by 51% in August 2026 to $21,200.92 and continued to increase in the following months.
+![Revenue YoY]()
+
