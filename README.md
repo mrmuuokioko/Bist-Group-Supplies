@@ -51,7 +51,7 @@ Electronics account for the majority share of sales at 24.89%, with revenue of $
 Beauty products are high in demand, with an order volume of 28. They contributed a low share of revenue (14.22%) and an AOV of $2,670.28, the lowest among product categories.
 
 Sports products have the least number of orders at 22, producing a percentage share of revenue of 14.67%. The average order value (AOV) is decent at $3,507.70, making it the third-highest.
-![Products]()
+![Products](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Products_Bist%20Group%20Supplies.png)
 
 
 
