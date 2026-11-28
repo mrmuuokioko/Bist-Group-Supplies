@@ -27,3 +27,5 @@ After peaking in April 2025, there has been a rollercoaster in sales performance
 Below is the overview page from the Power BI dashboard, and more examples are included throughout the report. 
 
 The entire interactive dashboard can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
+
+![Dashboard Overview](https://github.com/mrmuuokioko/Bist-Group-Supplies/assets/)
