@@ -39,5 +39,5 @@ The month of February peaked on a year-on-year basis. 2026 generated a revenue o
 Sales dropped drastically in March 2026 to a low of $6,742.06. The Spring Launch 2026 campaign ran from the first day of the month to the last, making it a poor-performing marketing campaign. This is the last campaign in the data model. The subsequent sales were generated organically.
 Sales increased consecutively in April and May and later dropped in June by 52% to $6,132.94. June performed poorly on a year-on-year basis. No marketing campaigns ran during this month in both years. This is a poor-performing month for the business.
 July 2026 recorded an increase in sales, generating revenue of $44,633.84, which is a 49% increase from the previous year. Sales then dropped by 51% in August 2026 to $21,200.92 and continued to increase in the following months.
-![Revenue YoY]()
+![Revenue YoY](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Revenue%20YoY.png)
 
