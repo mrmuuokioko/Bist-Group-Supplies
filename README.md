@@ -43,6 +43,9 @@ Sales dropped drastically in March 2026 to a low of $6,742.06. The Spring Launch
 
 Sales increased consecutively in April and May and later dropped in June by 52% to $6,132.94. June performed poorly on a year-on-year basis. No marketing campaigns ran during this month in both years. This is a poor-performing month for the business.
 July 2026 recorded an increase in sales, generating revenue of $44,633.84, which is a 49% increase from the previous year. Sales then dropped by 51% in August 2026 to $21,200.92 and continued to increase in the following months.
+
+Below is an illustration of revenue performance on a year-on-year basis.
+
 ![Revenue YoY](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Revenue%20YoY.png)
 
 ### Product-Level Performance
@@ -51,6 +54,8 @@ Electronics account for the majority share of sales at 24.89%, with revenue of $
 Beauty products are high in demand, with an order volume of 28. They contributed a low share of revenue (14.22%) and an AOV of $2,670.28, the lowest among product categories.
 
 Sports products have the least number of orders at 22, producing a percentage share of revenue of 14.67%. The average order value (AOV) is decent at $3,507.70, making it the third-highest.
+
+Below is the products insights page from the Power BI dashboard.
 
 ![Products](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Products_Bist%20Group%20Supplies.png)
 
@@ -61,11 +66,15 @@ The loss in August 2025 of -$4,934.90 is as a result of the company not making a
 November 2025 recorded a loss of -$2,252.86, attributed to the Black Friday campaign running during that period, which was more costly than the revenue generated.
 
 March 2026 recorded a loss of -$6,157.24 due to the company making less sales than the amount spent to run the Spring Launch 2026 campaign.
-The highest profit was recorded in April 2025, amounting to $41,597.16, followed by July 2026 and December 2025 at $39,650.83 and $38,261.18, respectively. None of these can be directly attributed to marketing campaigns since none were running during these periods. 
+The highest profit was recorded in April 2025, amounting to $41,597.16, followed by July 2026 and December 2025 at $39,650.83 and $38,261.18, respectively. None of these can be directly attributed to marketing campaigns since none were running during these periods.
+
+This is the performance of the company's operating profit on a year-on-year basis.
 
 ![Operating Profit](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Operating%20Profit%20YoY.png)
 
 Electronics are the overall greatest contributors of profit at $114,469.98 followed by apparel and home products both at $89,661.12 and $69,571.71 respectively.
+
+Below is the profits page from the Power BI dashboard.
 
 ![Profits](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Profits_Bist%20Group%20Supplies.png)
 
