@@ -67,7 +67,7 @@ The highest profit was recorded in April 2025, amounting to $41,597.16, followed
 
 Electronics are the overall greatest contributors of profit at $114,469.98 followed by apparel and home products both at $89,661.12 and $69,571.71 respectively.
 
-![Profits]()
+![Profits](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Profits_Bist%20Group%20Supplies.png)
 
 
 
