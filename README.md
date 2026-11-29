@@ -104,11 +104,11 @@ Latin America improved in sales on a year-on-year basis by 40% in order volume, 
 
 Asia Pacific recorded the most significant drop in sales on a year-on-year basis. Sales dropped by 0.00% in order volume, -42.61% in revenue, and -42.61% in AOV. This was largely driven by a drop in home products: -50% in order volume, -96.16% in revenue, and -92.32% in AOV.
 
-![Regions]()
+![Regions](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Region_Bist%20Group%20Supplies.png)
 
 
 ### Recommendations
-With Spring Launch 2026 contributing to the company making a loss while its counterpart in 2025 led to profits;  change the marketing channel in Spring Launch 2026 to Email from Social to match the Spring Launch campaign.
+With Spring Launch 2026 contributing to the company making a loss while its counterpart in 2025 led to profits;  change the marketing channel in Spring Launch 2026 from Social to Email to match the Spring Launch campaign.
 
 For the marketing campaigns that use the Social channel; ensure that the link goes directly to the exact products you described rather than the company’s homepage. Make sure you state who the product is not for. Honest reviews send fewer, better buyers.
 
