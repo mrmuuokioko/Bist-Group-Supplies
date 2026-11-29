@@ -65,7 +65,7 @@ The loss in August 2025 of -$4,934.90 is as a result of the company not making a
 
 November 2025 recorded a loss of -$2,252.86, attributed to the Black Friday campaign running during that period, which was more costly than the revenue generated.
 
-March 2026 recorded a loss of -$6,157.24 due to the company making less sales than the amount spent to run the Spring Launch 2026 campaign.
+March 2026 recorded a loss of -$6,157.24 because the company made less in sales than it spent to run the Spring Launch 2026 campaign.
 The highest profit was recorded in April 2025, amounting to $41,597.16, followed by July 2026 and December 2025 at $39,650.83 and $38,261.18, respectively. None of these can be directly attributed to marketing campaigns since none were running during these periods.
 
 This is the performance of the company's operating profit on a year-on-year basis.
@@ -95,6 +95,14 @@ Below is the marketing insights page from the Power BI dashboard.
 
 ![Campaigns](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Marketing_Bist%20Group%20Supplies.png)
 
+### Recommendations
+With Spring Launch 2026 contributing to the company making a loss while its counterpart in 2025 led to profits;  change the marketing channel in Spring Launch 2026 to Email from Social to match the Spring Launch campaign.
+
+For the marketing campaigns that use the Social channel; ensure that the link goes directly to the exact products you described rather than the company’s homepage. Make sure you state who the product is not for. Honest reviews send fewer, better buyers.
+
+With only two marketing campaigns having more Earnings Per Click (EPC) than Cost Per Click (CPC), i.e., Spring Launch and New Year Clearance; drop or restructure all marketing campaigns that have a higher CPC than EPC.
+
+For the marketing campaigns that have a high Click-Through Rate and low sales; restructure the campaign to make sure that the products you are marketing align with the readers’ needs.
 
 
 
