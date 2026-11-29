@@ -95,6 +95,18 @@ Below is the marketing insights page from the Power BI dashboard.
 
 ![Campaigns](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Marketing_Bist%20Group%20Supplies.png)
 
+### Regional Comparison
+Middle East is the biggest contributor to overall revenue at a 24.71% share, and an amount of $129,988.83. The region recorded a year-on-year drop of 40% in order volume, -42.87% in revenue, and -4.47% in average order value (AOV).
+
+Europe made the largest improvement on a year-on-year basis by 0.00% in order volume, 170.37% in revenue, and 170.37% in AOV. This increase was greatly contributed to by an increase in apparel sales by 100% in order volume, 1,247.43% in revenue, and 573.71% in AOV.
+
+Latin America improved in sales on a year-on-year basis by 40% in order volume, 70.25% in revenue, and 21.61% in AOV. This is attributed to an increase in the purchase of home and industrial products. Both categories increased by 33.33% and 50% in order volume, 255.97% and 188.36% in revenue, and 166.98% and 92.24% in AOV.
+
+Asia Pacific recorded the most significant drop in sales on a year-on-year basis. Sales dropped by 0.00% in order volume, -42.61% in revenue, and -42.61% in AOV. This was largely driven by a drop in home products: -50% in order volume, -96.16% in revenue, and -92.32% in AOV.
+
+![Regions]()
+
+
 ### Recommendations
 With Spring Launch 2026 contributing to the company making a loss while its counterpart in 2025 led to profits;  change the marketing channel in Spring Launch 2026 to Email from Social to match the Spring Launch campaign.
 
