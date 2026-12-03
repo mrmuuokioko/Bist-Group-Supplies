@@ -1,1 +1,249 @@
+Revenue
+Total Revenue
+total_sales = SUM(fact_sales[line_total])
+
+Year-to-Date Revenue
+ytd_total_sales = 
+    TOTALYTD(
+        [total_sales],
+        dim_date[date])
+
+
+Prior Year-to-Date Revenue
+pytd_total_sales = 
+    CALCULATE(
+        [ytd_total_sales],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Revenue
+yoy_total_sales = 
+    DIVIDE(
+        [ytd_total_sales] - [pytd_total_sales], 
+        [pytd_total_sales])
+
+Orders
+Total Orders
+total_orders = DISTINCTCOUNT(fact_sales[order_id])
+
+Year-to-Date Orders
+ytd_total_orders = 
+    TOTALYTD(
+        [total_orders],
+        dim_date[date])
+
+
+
+Prior Year-to-Date Orders
+pytd_total_orders = 
+    CALCULATE(
+        [ytd_total_orders],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Orders
+yoy_total_orders = 
+    DIVIDE(
+        [ytd_total_orders] - [pytd_total_orders], 
+        [pytd_total_orders])
+
+Average Order Value (AOV)
+AOV
+aov = 
+    DIVIDE(
+        [total_sales], 
+        [total_orders])
+
+Year-to-Date AOV
+ytd_aov = 
+    TOTALYTD(
+        [aov],
+        dim_date[date])
+
+Prior Year-to-Date AOV
+pytd_aov = 
+    CALCULATE(
+        [ytd_aov],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year AOV
+yoy_aov = 
+    DIVIDE(
+        [ytd_aov] - [pytd_aov], 
+        [pytd_aov])
+
+Profit
+Gross Profit
+gross_profit = [total_sales] - [total_cost]
+
+Year-to-Date Gross Profit
+ytd_gross_profit = 
+    TOTALYTD(
+        [gross_profit],
+        dim_date[date])
+
+Prior Year-to-Date Gross Profit
+pytd_gross_profit = 
+    CALCULATE(
+        [ytd_gross_profit],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Gross Profit
+yoy_gross_profit = 
+    DIVIDE(
+        [ytd_gross_profit] - [pytd_gross_profit], 
+        [pytd_gross_profit])
+
+Operating Profit
+operating_profit = [gross_profit] - [total_campaign_spend]
+
+Year-to-Date Operating Profit
+ytd_operating_profit = 
+    TOTALYTD(
+        [operating_profit],
+        dim_date[date])
+
+
+
+Prior Year-to-Date Operating Profit
+pytd_operating_profit = 
+    CALCULATE(
+        [ytd_operating_profit],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Operating Profit
+yoy_operating_profit = 
+    DIVIDE(
+        [ytd_operating_profit] - [pytd_operating_profit],
+        [pytd_operating_profit])
+
+Profit Margin
+Gross Margin
+gross_margin = 
+    DIVIDE(
+        [gross_profit], 
+        [total_sales])
+
+Operating Margin
+operating_margin = 
+    DIVIDE(
+        [operating_profit], 
+        [total_sales])
+
+Click-Through Rate (CTR)
+CTR
+ctr = 
+    DIVIDE(
+        [total_clicks],
+         [total_impressions])
+
+
+
+
+Year-to-Date CTR
+ytd_ctr = 
+    TOTALYTD(
+        [ctr],
+        dim_date[date])
+
+Prior Year-to-Date CTR
+pytd_ctr = 
+    CALCULATE(
+        [ytd_ctr],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year CTR
+yoy_ctr = 
+    DIVIDE(
+        [ytd_ctr] - [pytd_ctr],
+        [pytd_ctr])
+
+Cost Per Click (CPC)
+CPC
+cpc = 
+    DIVIDE(
+        [total_campaign_spend],
+        [total_clicks])
+
+Year-to-Date CPC
+ytd_cpc = 
+    TOTALYTD(
+        [cpc],
+        dim_date[date])
+
+ 
+Prior Year-to-Date CPC
+pytd_cpc = 
+    CALCULATE(
+        [ytd_cpc],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year CPC
+yoy_cpc = 
+    DIVIDE(
+        [ytd_cpc] - [pytd_cpc],
+        [pytd_cpc])
+
+Earnings Per Click (EPC)
+EPC
+epc(revenue) = 
+    DIVIDE(
+        [total_sales],
+        [total_clicks])
+
+Year-to-Date EPC
+ytd_epc(revenue) = 
+    TOTALYTD(
+        [epc(revenue)],
+        dim_date[date])
+
+Prior Year-to-Date EPC
+pytd_epc(revenue) = 
+    CALCULATE(
+        [ytd_epc(revenue)],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+ 
+Year-on-Year EPC
+yoy_epc(revenue) = 
+    DIVIDE(
+        [ytd_epc(revenue)] - [pytd_epc(revenue)],
+        [pytd_epc(revenue)])
+
+Cost Per Mille (CPM)
+CPM
+cpm = 
+    (
+        DIVIDE(
+            [total_campaign_spend],
+            [total_impressions])
+    )
+    * 1000
+
+Year-to-Date CPM
+ytd_cpm = 
+    TOTALYTD(
+        [cpm],
+        dim_date[date])
+
+Prior Year-to-Date CPM
+pytd_cpm = 
+    CALCULATE(
+        [ytd_cpm],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year CPM
+yoy_cpm = 
+    DIVIDE(
+        [ytd_cpm] - [pytd_cpm],
+        [pytd_cpm])
+
+
 
