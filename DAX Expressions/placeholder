@@ -1,4 +1,7 @@
 Revenue
+Target Revenue
+total_target_revenue = SUM(fact_sales_targets[target_revenue])
+
 Total Revenue
 total_sales = SUM(fact_sales[line_total])
 
@@ -244,6 +247,116 @@ yoy_cpm =
     DIVIDE(
         [ytd_cpm] - [pytd_cpm],
         [pytd_cpm])
+
+Total Clicks
+total_clicks = SUM(fact_campaign_spend[clicks])
+
+Total Impressions
+total_impressions = SUM(fact_campaign_spend[impressions])
+
+Total Cost
+total_cost = SUM(fact_sales[unit_cost])
+
+Capital Employed
+Total Capital Employed
+capital_employed = [total_cost] + [total_campaign_spend]
+
+Year-to-Date Capital Employed
+ytd_capital_employed = 
+    TOTALYTD(
+        [capital_employed],
+        dim_date[date])
+
+Prior Year-to-Date Capital Employed
+pytd_capital_employed = 
+    CALCULATE(
+        [ytd_capital_employed],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Capital Employed
+yoy_capital_employed = 
+    DIVIDE(
+        [ytd_capital_employed] - [pytd_capital_employed],
+        [pytd_capital_employed])
+
+
+Customers
+Base Customers
+base_total_customers = COUNT(dim_customer[customer_id])
+
+Active Customers
+total_active_customers = DISTINCTCOUNT(fact_sales[customer_id])
+
+Year-to-Date Active Customers
+ytd_active_customers = 
+    TOTALYTD(
+        [total_active_customers],
+        dim_date[date])
+
+Prior Year-to-Date Active Customers
+pytd_active_customers = 
+    CALCULATE(
+        [ytd_active_customers],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Active Customers
+yoy_active_customers = 
+    DIVIDE(
+        [ytd_active_customers] - [pytd_active_customers],
+        [pytd_active_customers])
+
+Return
+Total Return
+return = 
+    DIVIDE(
+        [operating_profit],
+        [capital_employed])
+
+Year-to-Date Return
+ytd_return = 
+    TOTALYTD(
+        [return],
+        dim_date[date])
+
+ 
+Prior Year-to-Date Return
+pytd_return = 
+    CALCULATE(
+        [ytd_return],
+        SAMEPERIODLASTYEAR(dim_date[date])
+    )
+
+Year-on-Year Return
+ytd_return = 
+    TOTALYTD(
+        [return],
+        dim_date[date])
+
+Campaign Spend
+Total Campaign Spend
+total_campaign_spend = SUM(fact_campaign_spend[spend])
+
+Year-to-Date Campaign Spend
+ytd_total_campaign_spend = 
+    TOTALYTD(
+        [total_campaign_spend],
+        dim_date[date])
+
+Prior Year-to-Date Campaign Spend
+pytd_total_campaign_spend = 
+    CALCULATE(
+        [ytd_total_campaign_spend],
+        SAMEPERIODLASTYEAR(dim_date[date])
+        )
+
+Year-on-Year Campaign Spend
+ytd_total_campaign_spend = 
+    TOTALYTD(
+        [total_campaign_spend],
+        dim_date[date])
+
 
 
 
