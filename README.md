@@ -9,13 +9,13 @@ Insights and recommendations are provided in the following key areas:
 -	**Campaign Spend Success:** An assessment of marketing efforts on sales, orders, and the company’s ability to achieve its sales targets.
 -	**Regional Comparisons:** An evaluation of share of revenue by region.
 
-You can download an interactive Power BI dashboard [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
+You can download an interactive Power BI dashboard [**here.**](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
 
-The DAX Expressions used in this project can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/DAX%20Expressions/DAX%20Expressions%20(Bist%20Group%20Supplies).pdf)
+The DAX Expressions used in this project can be downloaded [**here.**](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/DAX%20Expressions/DAX%20Expressions%20(Bist%20Group%20Supplies).pdf)
 
-The documentation for transforming the data model is available [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies-Data-Model/blob/main/README.md)
+The documentation for transforming the data model is available [**here.**](https://github.com/mrmuuokioko/Bist-Group-Supplies-Data-Model/blob/main/README.md)
 
-You can download the raw dataset [here.]()
+You can download the raw dataset [**here.**]()
 
 # Data Structure and Initial Checks
 Bist Group’s data model consists of 12 tables: fact_sales, fact_sales_targets, fact_campaign_spend, fact_promoted_campaign, fact_inventory, fact_order_process, dim_campaign, dim_customer, dim_date, dim_geo, dim_order_flags, dim_product, and security_rls. fact_sales is the main fact table with 200 records.
@@ -29,7 +29,8 @@ Below is an entity relationship diagram.
 After peaking in April 2025, there has been a rollercoaster in sales performance with significant peaks in December 2025 and July 2026. Significant declines were recorded in September 2025, March 2026, and June 2026. June 2026 is the only month that managed to beat its target, with revenue of $6,132.94 and a target revenue of $6,000.  No sales were made in August 2025. Key performance indicators have shown a year-on-year decline in revenue and average order value (AOV) of -2.47%, while order volume remained at a constant rate of 0.00%. While the revenue generated never fell far from its targets, the following sections will explore additional contributing factors and highlight key areas for improvement.
 
 Below is the overview page from the Power BI dashboard, and more examples are included throughout the report. 
-The entire interactive dashboard can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
+
+The entire interactive dashboard can be downloaded [**here.**](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
 
 ![Dashboard Overview](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Report%20Pages/Overview_Bist%20Group%20Supplies.png)
 
