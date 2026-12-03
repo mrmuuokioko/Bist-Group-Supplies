@@ -11,6 +11,8 @@ Insights and recommendations are provided in the following key areas:
 
 You can download an interactive Power BI dashboard here.
 
+The DAX Expressions used in this project can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/DAX%20Expressions/placeholder)
+
 The documentation for fine-tuning the data model is available here.
 
 # Data Structure and Initial Checks
