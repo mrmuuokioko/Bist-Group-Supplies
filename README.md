@@ -9,7 +9,7 @@ Insights and recommendations are provided in the following key areas:
 -	**Campaign Spend Success:** An assessment of marketing efforts on sales, orders, and the company’s ability to achieve its sales targets.
 -	**Regional Comparisons:** An evaluation of share of revenue by region.
 
-You can download an interactive Power BI dashboard here.
+You can download an interactive Power BI dashboard [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/Power%20BI%20Report/bist_group_supplies.pbix)
 
 The DAX Expressions used in this project can be downloaded [here.](https://github.com/mrmuuokioko/Bist-Group-Supplies/blob/main/DAX%20Expressions/placeholder)
 
