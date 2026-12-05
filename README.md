@@ -121,6 +121,6 @@ With only two marketing campaigns having more Earnings Per Click (EPC) than Cost
 
 For the marketing campaigns that have a high Click-Through Rate and low sales; **restructure the campaign to make sure that the products you are marketing align with the readers’ needs**.
 
-**Run campaigns in the months of April,,and December**.
+**Run campaigns in April, May, July, and December**. These are the best-performing months on a year-on-year basis without the help of marketing campaigns.
 
 
