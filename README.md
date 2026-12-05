@@ -92,7 +92,7 @@ The campaigns with the highest Click-Through Rate (CTR) and lowest revenue are: 
 
 **Back to School campaign has the highest Click-Through Rate (CTR) of 4.19% and the lowest conversions**, producing a revenue of $3,181.20. It is closely followed by Black Friday with a 4.16% Click-Through Rate (CTR) and revenue of $10,298.68. Spring Launch is third with a CTR of 3.08% and a revenue of $6,742.06.
 
-Black Friday had the highest Cost Per Click (CPC)of $1.84 and Earnings Per Click (EPC) of $0.67, **making it the worst campaign**. The campaigns with a higher CPC than EPC are: Summer Sale at CPC of $0.32 and EPC of $0.25, Back to School at CPC of $0.24 and EPC of $0.08, and Spring Launch 2026 at CPC of $0.23 and EPC of $0.13.
+**Black Friday had the highest Cost Per Click (CPC)of $1.84 and Earnings Per Click (EPC) of $0.67, making it the worst campaign**. The campaigns with a higher CPC than EPC are: Summer Sale at CPC of $0.32 and EPC of $0.25, Back to School at CPC of $0.24 and EPC of $0.08, and Spring Launch 2026 at CPC of $0.23 and EPC of $0.13.
 
 **The campaigns that generated more Earnings Per Click (EPC) than Cost Per Click (CPC) are**: Spring Launch at EPC of $0.86 and CPC of $0.17, and New Year Clearance at EPC of $0.69 and CPC of $0.28.
 
